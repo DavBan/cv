@@ -7,6 +7,7 @@ requires-python = ">=3.14"
 dependencies = [
     "jinja2>=3.1.6",
     "jupytext>=1.19.4",
+    "latexmake",
     "matplotlib>=3.11.0",
     "myst-nb>=1.4.0",
     "myst-parser>=5.1.0",
@@ -36,3 +37,6 @@ rest = [
     "esbonio>=1.0.0b8",
     "rstcheck>=6.2.5",
 ]
+
+[tool.uv.sources]
+latexmake = { git = "https://github.com/JanKanis/latexmk.py" }

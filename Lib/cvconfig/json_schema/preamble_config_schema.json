@@ -1,0 +1,18 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "Lib/cvconfig/json_schema/preamble_config_schema",
+    "title": "Schema for Latex Preamble using JSON",
+    "description": "",
+    "type": "object",
+    "properties": {
+        "language": {
+            "enum": [
+                "english",
+                "french"
+            ]
+        },
+        "margin": {
+            
+        }
+    }
+}
